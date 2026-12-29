@@ -103,7 +103,7 @@ Even with this rule, and after matching against the satellite images directly as
 
 In the satellite image alone (on the right), there is no white line along the water, only a straight road further up on the land. What we thought were the reeds at the top left is also just an orchard.
 
-After starting over, we also skipped the lakes around the Mediterranean at first because their files were in another folder, and of course the correct one was among them. We only noticed this on the last night. The outline search did not help either, even after rotating the photo. We only used the two banks, which are just smooth lines, so they fit somewhere on thousands of lakes. Even on the correct lake, the best fit was around 540 m away from where the drone really was. Adding the reeds would not have helped, since OpenStreetMap counts them as part of the lake:
+When we redid the outline search with the photo the right way up, we accidentally left out the lakes around the Mediterranean because their files were in another folder, and of course the correct one was among them. We only noticed this on the last night. However, the missing files were not the only problem. We only matched the two banks, which are just smooth lines, so they fit somewhere on thousands of lakes. Even on the correct lake, the best fit was around 540 m away from where the drone really was. Adding the reeds would not have helped, since OpenStreetMap counts them as part of the lake:
 
 {% asset_img reeds_outline.jpg The OpenStreetMap outline going around the reeds, and our photo at the real spot %}
 
