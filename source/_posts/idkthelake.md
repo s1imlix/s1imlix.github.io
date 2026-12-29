@@ -109,9 +109,7 @@ After starting over, we also skipped the lakes around the Mediterranean at first
 
 So the outline alone is not enough, we have to look for the reeds, the forest and the road on the satellite image. Since this was a dead end, we leave out the code for it.
 
-We got to the lake the slow way first, but there is a much shorter way that does not need any outlines, so we show that one here.
-
-What is around the lake is also on OpenStreetMap, and [QLever](https://qlever.dev/osm-planet) lets us query the whole planet at once, so we do not even have to guess the country. We can just describe the lake, and keep adding conditions until the list is short enough to scroll through. The script for counting how many lakes are left after each step is at {% asset_link count_lakes.py %}.
+Based on this idea, we decide to use OpenStreetMap again, as what is around the lake is also on the map. [QLever](https://qlever.dev/osm-planet) lets us query the whole planet at once, so we do not even have to guess the country. We can just describe the lake, and keep adding conditions until the list is short enough to scroll through. The script for counting how many lakes are left after each step is at {% asset_link count_lakes.py %}.
 
 First, the flag is the name of the lake, so it must have a name. It should also be something we can look up, so we ask for a Wikipedia page as well:
 
