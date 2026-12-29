@@ -1,5 +1,5 @@
 ---
-title: "[OSINT] idkthelake"
+title: "idktheCTF 2026 - idkthelake (OSINT)"
 ctf: "idktheCTF 2026"
 date: 2026-12-28
 categories: osint
@@ -7,10 +7,8 @@ tags: [ctf, osint]
 difficulty: medium
 points: 500
 flag_format: "idk{name_of_lake}"
-author: "mushroom_soup"
+author: "s1imlix (mushroom_soup)"
 ---
-
-My favorite category is OSINT because it gives me excuses to stare at Google Maps and doze off for a few hours.
 
 > Boy you thought Ocean Source Intelligence was easy?! Fine, allow me to switch it up. Can you can find this lake?
 
@@ -218,3 +216,7 @@ idk{lake_boraboy}
 ```
 
 Satellite images: Esri World Imagery. Map data: © OpenStreetMap contributors.
+
+## Side note
+
+My favorite category is OSINT because it gives me excuses to stare at Google Maps and doze off for a few hours. Thanks for reading all the way to the end!
